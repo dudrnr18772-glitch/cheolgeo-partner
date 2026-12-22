@@ -1,35 +1,14 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://cheolgeopartner.com/</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://cheolgeopartner.com/services/closing-demolition/</loc>
-    <lastmod>2026-11-09</lastmod>
-  </url>
-  <url>
-    <loc>https://cheolgeopartner.com/services/restoration/</loc>
-    <lastmod>2026-11-09</lastmod>
-  </url>
-  <url>
-    <loc>https://cheolgeopartner.com/costs/</loc>
-    <lastmod>2026-11-09</lastmod>
-  </url>
-  <url>
-    <loc>https://cheolgeopartner.com/industries/</loc>
-    <lastmod>2026-11-09</lastmod>
-  </url>
-  <url>
-    <loc>https://cheolgeopartner.com/regions/</loc>
-    <lastmod>2026-11-09</lastmod>
-  </url>
-  <url>
-    <loc>https://cheolgeopartner.com/cases/</loc>
-    <lastmod>2026-11-09</lastmod>
-  </url>
-  <url>
-    <loc>https://cheolgeopartner.com/process/</loc>
-    <lastmod>2026-11-09</lastmod>
-  </url>
+  <url><loc>https://cheolgeopartner.com/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://cheolgeopartner.com/cases/</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://cheolgeopartner.com/costs/</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://cheolgeopartner.com/industries/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://cheolgeopartner.com/industries/cafe-restoration/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://cheolgeopartner.com/industries/restaurant-demolition/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://cheolgeopartner.com/process/</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://cheolgeopartner.com/regions/</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://cheolgeopartner.com/services/closing-demolition/</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://cheolgeopartner.com/services/restoration/</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://cheolgeopartner.com/support/store-demolition/</loc><lastmod>2026-12-22</lastmod></url>
 </urlset>
